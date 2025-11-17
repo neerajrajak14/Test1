@@ -8,6 +8,11 @@ public class Test1Application {
 
 	public static void main(String[] args) {
 		SpringApplication.run(Test1Application.class, args);
+
+		String name = "Mike";
+		int x = 100;
+        boolean isPreasent=false;
+		int y = 200
 	}
 
 }
